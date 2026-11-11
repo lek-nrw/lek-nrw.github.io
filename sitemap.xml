@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://lek-nrw.de/ueber-uns/</loc>
+    <lastmod>2026-11-11T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://lek-nrw.de/veroeffentlichungen/pressemeldungen/20261016-wahlrecht/</loc>
     <lastmod>2026-10-16T00:00:00+00:00</lastmod>
   </url><url>
@@ -53,9 +56,6 @@
     <loc>https://lek-nrw.de/veroeffentlichungen/stellungsnahmen/2026-01-28-apo-gost/</loc>
     <lastmod>2026-01-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://lek-nrw.de/ueber-uns/</loc>
-    <lastmod>2026-01-20T23:57:35+01:00</lastmod>
-  </url><url>
     <loc>https://lek-nrw.de/veroeffentlichungen/pressemeldungen/2026-01-14-inklusion-endet-nicht-mit-der-sekundarstufe-i/</loc>
     <lastmod>2026-01-14T00:00:00+00:00</lastmod>
   </url><url>
@@ -79,6 +79,15 @@
   </url><url>
     <loc>https://lek-nrw.de/links/verbaende/</loc>
   </url><url>
+    <loc>https://lek-nrw.de/tags/</loc>
+    <lastmod>2026-11-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://lek-nrw.de/tags/%C3%BCber-uns/</loc>
+    <lastmod>2026-11-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://lek-nrw.de/ueber-uns/vorstand/</loc>
+    <lastmod>2026-11-11T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://lek-nrw.de/categories/</loc>
     <lastmod>2026-01-29T00:00:00+00:00</lastmod>
   </url><url>
@@ -95,9 +104,6 @@
     <lastmod>2026-01-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://lek-nrw.de/categories/pressemitteilung/</loc>
-    <lastmod>2026-01-29T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://lek-nrw.de/tags/</loc>
     <lastmod>2026-01-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://lek-nrw.de/tags/vielfalt/</loc>
@@ -124,9 +130,6 @@
     <loc>https://lek-nrw.de/ueber-uns/mitglieder/</loc>
     <lastmod>2026-01-14T01:39:50+01:00</lastmod>
   </url><url>
-    <loc>https://lek-nrw.de/tags/%C3%BCber-uns/</loc>
-    <lastmod>2026-01-14T01:39:50+01:00</lastmod>
-  </url><url>
     <loc>https://lek-nrw.de/categories/links/</loc>
     <lastmod>2026-01-14T00:39:02+01:00</lastmod>
   </url><url>
@@ -137,9 +140,6 @@
     <lastmod>2025-05-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://lek-nrw.de/satzung/</loc>
-    <lastmod>2025-05-17T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://lek-nrw.de/ueber-uns/vorstand/</loc>
     <lastmod>2025-05-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://lek-nrw.de/veroeffentlichungen/archiv/</loc>
